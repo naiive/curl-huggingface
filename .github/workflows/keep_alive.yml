@@ -13,5 +13,5 @@ jobs:
         run: |
           curl -s -o /dev/null -w "%{http_code}" \
             https://naiivebeluga-naiive-bot.hf.space
-          curl -s -o /dev/null -w "%{http_code}" \
-            https://naiivebeluga-naiive-top.hf.space
+          # curl -s -o /dev/null -w "%{http_code}" \
+          #   https://naiivebeluga-naiive-top.hf.space
